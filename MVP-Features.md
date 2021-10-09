@@ -1,5 +1,3 @@
-# MVP Features
-
 ## Bookings
 * Users will be able to book a place to stay.
 
